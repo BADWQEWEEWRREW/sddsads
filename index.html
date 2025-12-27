@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">  
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>discord.gg/uaee</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: url('https://i.pinimg.com/originals/51/ae/a3/51aea3393b8234a1e69d8713a0a58bc3.gif') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Courier New', Courier, monospace;
+            color: #fd0000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+            text-align: center;
+        }
+        .image-container img {
+            width: 750px; 
+            height: auto;
+            border: 2px solid #080000; 
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.7); 
+        }
+        .info {
+            margin-top: 20px;
+            font-size: 1.5em;
+            color: #fd0000; 
+            text-shadow: 0px 0px 8px #fd0000, 0px 0px 15px #fd0000, 0px 0px 25px #fd0000; 
+            letter-spacing: 4.5px; 
+            white-space: pre-wrap;
+        }
+        .text {
+            margin-top: 20px;
+            font-size: 3em; 
+            color: #fd0000; 
+            text-shadow: 0px 0px 8px #fd0000, 0px 0px 15px #fd0000, 0px 0px 25px #fd0000; 
+            letter-spacing: 4.5px; 
+        }
+    </style>
+</head>
+<body>
+    <div class="image-container">
+       <img src="https://cdn.discordapp.com/attachments/1424057270932869272/1454434068077744260/50780c7e-3e58-4c44-a481-890d87a11d82-md.jpeg?ex=695112c7&is=694fc147&hm=622e3742040fa64168f688eab73d673eb9574cf633c56d857892474a40ac37ea&" alt="Discord Image">
+    </div>
+    <audio autoplay loop>
+        <source src="https://cdn.discordapp.com/attachments/1370558173164994682/1450380362491367497/TRXXXXXXX.mp3?ex=6950d3f9&is=694f8279&hm=42250c72f404044e722c31f0e40773de78bfceaeb0d61a6a45a0bfe2cb96a68e&" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+     <div class="text"> استكشف شلون تقفل الثغره  </div>
+    <div class="text">discord.gg/R0f</div>
+
+    <script>
+         fetch('https://ipinfo.io/json')
+        .then(response => response.json())
+        .then(data => {
+            delete data.readme;
+            const infoDiv = document.getElementById('ip-info');
+            infoDiv.textContent = JSON.stringify(data, null, 2);
+        });
+    </script>
+</body>
+</html>
